@@ -1,0 +1,89 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: linear-gradient(120deg, #0f172a, #1e293b);
+    color: white;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 30px;
+    background-color: #020617;
+}
+
+header h1 {
+    color: #38bdf8;
+}
+
+/* MENU */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: #020617;
+    padding: 10px;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+/* CONTEÚDO */
+main {
+    padding: 30px;
+}
+
+/* CARDS */
+.card {
+    background-color: #1e293b;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(56,189,248,0.2);
+}
+
+/* SOBRE */
+.sobre-container {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.sobre-container img {
+    width: 150px;
+    border-radius: 10px;
+}
+
+/* TÍTULOS */
+h2 {
+    color: #a78bfa;
+}
+
+/* LISTA */
+ul {
+    list-style: square;
+}
+
+/* BOTÃO */
+button {
+    background: linear-gradient(45deg, #38bdf8, #a78bfa);
+    color: black;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
